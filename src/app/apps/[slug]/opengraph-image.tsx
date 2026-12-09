@@ -44,20 +44,22 @@ export default async function AppOpenGraphImage({
         >
           <div
             style={{
+              display: "flex",
               width: 14,
               height: 14,
               borderRadius: 999,
               backgroundColor: accent,
             }}
           />
-          <span>
-            {siteConfig.shortName} · {category}
-          </span>
+          <div style={{ display: "flex" }}>
+            {`${siteConfig.shortName} · ${category}`}
+          </div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div
             style={{
+              display: "flex",
               fontSize: 80,
               fontWeight: 700,
               letterSpacing: "-0.03em",
@@ -65,12 +67,19 @@ export default async function AppOpenGraphImage({
           >
             {title}
           </div>
-          <div style={{ fontSize: 32, color: "#a1a1a6", maxWidth: 920 }}>
+          <div
+            style={{
+              display: "flex",
+              fontSize: 32,
+              color: "#a1a1a6",
+              maxWidth: 920,
+            }}
+          >
             {subtitle}
           </div>
         </div>
 
-        <div style={{ fontSize: 22, color: "#6e6e73" }}>
+        <div style={{ display: "flex", fontSize: 22, color: "#6e6e73" }}>
           {app?.platforms.join(" · ") ?? "iOS · Android"}
         </div>
       </div>

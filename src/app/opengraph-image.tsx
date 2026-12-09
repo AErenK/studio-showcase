@@ -23,6 +23,7 @@ export default function OpenGraphImage() {
       >
         <div
           style={{
+            display: "flex",
             fontSize: 28,
             fontWeight: 600,
             color: "#86868b",
@@ -33,6 +34,7 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div
             style={{
+              display: "flex",
               fontSize: 68,
               fontWeight: 600,
               lineHeight: 1.08,
@@ -41,12 +43,19 @@ export default function OpenGraphImage() {
           >
             {siteConfig.localized.tr.tagline}
           </div>
-          <div style={{ fontSize: 26, color: "#a1a1a6", maxWidth: 880 }}>
+          <div
+            style={{
+              display: "flex",
+              fontSize: 26,
+              color: "#a1a1a6",
+              maxWidth: 880,
+            }}
+          >
             {siteConfig.localized.tr.description}
           </div>
         </div>
-        <div style={{ fontSize: 20, color: "#6e6e73" }}>
-          iOS · Android · {siteConfig.localized.tr.location}
+        <div style={{ display: "flex", fontSize: 20, color: "#6e6e73" }}>
+          {`iOS · Android · ${siteConfig.localized.tr.location}`}
         </div>
       </div>
     ),
