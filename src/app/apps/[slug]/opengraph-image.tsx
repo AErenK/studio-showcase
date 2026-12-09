@@ -14,7 +14,7 @@ export default async function AppOpenGraphImage({
   const app = getAppBySlug(slug);
 
   const title = app?.name ?? siteConfig.name;
-  const subtitle = app?.tagline ?? siteConfig.tagline;
+  const subtitle = app?.tagline ?? siteConfig.localized.tr.tagline;
   const category = app?.category ?? "Mobil Uygulama";
   const accent = app?.accentColor ?? "#34C759";
 
